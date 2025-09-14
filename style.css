@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "poppins", sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+}
+
+.profile-card {
+    display: flex;
+    flex-direction: column;
+    max-width: 370px;
+    width: 100%;
+    background: white;
+    border-radius: 24px;
+    padding: 25px;
+    box-shadow: 0 5px 10px black;
+}
+
+
+
+
+.image {
+    position: relative;
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    background-color: blue;
+    padding: 3px;
+    margin-bottom: 10px;
+}
+
+.image .profile-img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid white;
+}
+
+.profile-card .text-data {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: rgb(167, 69, 69);
+}
+
+.text-data .name {
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.text-data .job {
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.profile-card .media-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.media-buttons .link {
+    height: 34px;
+    width: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    border-radius: 50%;
+    margin: 0 8px;
+    background-color: rgba(30, 30, 116, 0.949);
+    text-decoration: none;
+}
+
+.profile-card .buttons{
+    display: flex;
+    align-items: center;
+    margin-top: 25px;
+}
+.buttons .button{
+    color:rgb(255, 255, 255);
+    font-size: 15px;
+    border: none;
+    border-radius: 24px;
+    margin: 0 10px;
+    padding: 8px 24px;
+    background-color: rgba(24, 24, 232, 0.612);
+    cursor: pointer;
+    transition: all 0..3s ease;
+}
+.buttons .button:hover{
+    background-color: rgba(45, 45, 153, 0.93);
+}
+.profile-card .analytics{
+    display: flex;
+    align-items: center;
+    margin-top:25px;
+}
+
+.analytics .data{
+    display: flex;
+    align-items: center;
+    color:blue;
+    align-items: column;
+    padding:0 20px;
+    border-right: 2px solid rgb(255, 173, 20);
+}
+data i {
+    font-size: 18px;
+    margin-right: 6px;
+}
+.data:last-child{
+    border-right: none;
+}
